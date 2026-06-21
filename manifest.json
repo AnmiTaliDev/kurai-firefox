@@ -1,0 +1,55 @@
+{
+  "manifest_version": 2,
+  "name": "Kurai",
+  "version": "1.0.0",
+  "description": "A dark terminal color palette for developers.",
+  "author": "AnmiTaliDev",
+  "homepage_url": "https://github.com/AnmiTaliDev/kurai",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "kurai@anmitalidev",
+      "strict_min_version": "60.0"
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#0D1117",
+      "frame_inactive": "#0D1117",
+      "tab_background_text": "#8B949E",
+      "tab_background_separator": "#30363D",
+      "tab_text": "#C9D1D9",
+      "tab_line": "#79C0FF",
+      "tab_loading": "#79C0FF",
+      "tab_selected": "#0D1117",
+      "ntp_background": "#0D1117",
+      "ntp_text": "#C9D1D9",
+      "toolbar": "#0D1117",
+      "toolbar_text": "#C9D1D9",
+      "toolbar_field": "#161B22",
+      "toolbar_field_text": "#C9D1D9",
+      "toolbar_field_border": "#30363D",
+      "toolbar_field_focus": "#161B22",
+      "toolbar_field_text_focus": "#C9D1D9",
+      "toolbar_field_border_focus": "#79C0FF",
+      "toolbar_field_highlight": "#E5C07B",
+      "toolbar_field_highlight_text": "#0D1117",
+      "toolbar_top_separator": "#30363D",
+      "toolbar_bottom_separator": "#30363D",
+      "toolbar_vertical_separator": "#30363D",
+      "icons": "#8B949E",
+      "icons_attention": "#79C0FF",
+      "button_background_hover": "#21262D",
+      "button_background_active": "#30363D",
+      "popup": "#161B22",
+      "popup_text": "#C9D1D9",
+      "popup_border": "#30363D",
+      "popup_highlight": "#21262D",
+      "popup_highlight_text": "#C9D1D9",
+      "sidebar": "#161B22",
+      "sidebar_text": "#C9D1D9",
+      "sidebar_highlight": "#21262D",
+      "sidebar_highlight_text": "#C9D1D9",
+      "sidebar_border": "#30363D"
+    }
+  }
+}
